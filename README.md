@@ -5,4 +5,4 @@ Producer utilizado nos testes: **https://github.com/renatogroffe/aspnetcore10-pr
 
 Exemplo de telemetria gerada na comunicação entre essas 2 aplicações:
 
-![Comunicação entre Producer e Consumer via RabbitMQ](img/grafana-otel-rabbitmq.png)
+![Comunicação entre Producer e Consumer via RabbitMQ](img/rabbitmq-otel-jaeger.png)
